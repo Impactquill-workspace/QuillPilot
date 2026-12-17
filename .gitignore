@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+*.db
+*.sqlite
+*.sqlite3
+celerybeat-schedule*
+
+# Node / Frontend / Extension
+node_modules/
+extension/dist/
+dashboard/dist/
+*.tsbuildinfo
+
+# Environment & Secrets
+.env
+.env.local
+*.pem
+*.key
+client_secret*.json
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
